@@ -1,2 +1,2 @@
 # Snake-Game
-A snak
+An oddly satisfying snake game that brings nostalgia.
